@@ -3,9 +3,7 @@
 Pon Dash VJ Helper (PDVH) は、DJとVJのシームレスなコミュニケーションと連携を実現するためのWebアプリケーションです。
 DJが次にかける曲の情報をリアルタイムにVJへ送信し、VJは受け取った情報を元に即座に素材検索を行い、準備が完了したことをDJへ通知することができます。
 
-おためし
-↓
-https://vdj.outergods.party/pdvh/
+おためし → https://vdj.outergods.party/pdvh/
 
 ## 🌟 主な機能
 
